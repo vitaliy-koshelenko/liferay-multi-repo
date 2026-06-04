@@ -104,3 +104,4 @@ If a merge conflict is detected, the script stops and displays an error. To reco
 - The script uses `git merge` (not rebase) to preserve commit history on both repos.
 - Merge commits are auto-generated with the message: `chore: sync <branch> from <remote>`.
 - Both remotes must be accessible (correct permissions / SSH keys or HTTPS credentials configured).
+- A new note from cloned repository.
